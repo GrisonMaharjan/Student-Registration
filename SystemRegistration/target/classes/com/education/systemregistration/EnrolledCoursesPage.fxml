@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="700.0" prefWidth="1000.0" style="-fx-background-color: #f5f7fa;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.education.systemregistration.EnrolledCoursesController">
+    <children>
+        <!-- Header with same style as dashboard -->
+        <HBox prefWidth="1000.0" style="-fx-background-color: #4a6baf; -fx-padding: 15;">
+            <children>
+                <Button fx:id="backButton" style="-fx-background-color: transparent; -fx-text-fill: white; -fx-font-weight: bold; -fx-cursor: hand;" text="← Back to Dashboard" />
+                <Label style="-fx-text-fill: white; -fx-font-size: 24; -fx-font-weight: bold;" text="My Enrolled Courses" />
+            </children>
+        </HBox>
+
+        <!-- Main Content Area -->
+        <VBox layoutX="0.0" layoutY="67.0" prefHeight="631.0" prefWidth="1000.0" spacing="20" style="-fx-padding: 20;">
+            <ScrollPane fitToWidth="true" hbarPolicy="NEVER" prefHeight="623.0" prefWidth="1000.0" style="-fx-background: transparent; -fx-background-color: transparent;" vbarPolicy="AS_NEEDED">
+                <content>
+                    <VBox fx:id="enrolledCoursesContainer" spacing="15" style="-fx-padding: 10;" />
+                </content>
+            </ScrollPane>
+        </VBox>
+    </children>
+</AnchorPane>
